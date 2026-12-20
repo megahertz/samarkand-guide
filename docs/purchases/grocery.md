@@ -69,7 +69,8 @@ Cамаркандская сеть поменьше. Самый интересн
   не путают, наличие показывается более-менее точно. Но бывает, зайдешь на сайт,
   а там пусто как в советских гастрономах.
 
-- [Korzinka Go](https://korzinka.uz/go)
+- [Korzinka Go](https://korzinka.uz/go) — с марта 2025 года доставляет по всему
+  Самарканду. Если товара нет, звонят и предлагают замену.
 
 - [Mango Market](https://www.instagram.com/_mango_market_)
   ([Android](https://play.google.com/store/apps/details?id=com.mangomarket&hl=ru),
