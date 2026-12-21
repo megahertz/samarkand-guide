@@ -6,11 +6,10 @@ export default {
     {
       id: 'kapitalbank',
       label: 'Капиталбанк',
-      location: [39.661755, 66.931671],
-      yandexMap: 'https://yandex.uz/maps/org/44437340908',
-      twoGis:
-        'https://2gis.uz/samarkand/branches/70000001076988422/firm/70000001076988423',
-      googleMap: 'https://goo.gl/maps/gYYnYvffT1xtoFfcA',
+      address: 'Узбекистанская 116А',
+      location: [39.639216, 66.939005],
+      yandexMap: 'https://yandex.uz/maps/org/16690864113',
+      twoGis: 'https://2gis.uz/samarkand/firm/70000001092973835',
       web: 'https://kapitalbank.uz/ru/',
       facebook: 'https://facebook.com/kapitalbank.uz',
       instagram: 'https://www.instagram.com/kapitalbank.uz/',
@@ -23,7 +22,9 @@ export default {
         '+998 (78) 210-00-62',
       ],
       description:
-        'Самый популярный у релокантов. Есть банкомат - обменник. ' +
+        'Самый популярный у релокантов. Главный офис теперь на ' +
+        'Узбекистанской, старое отделение на Нодирабегим 8 тоже работает. ' +
+        'Есть банкомат - обменник. ' +
         'Быстрее всего отвечают в instagram, так-же можно писать им в ' +
         'telegram бота.',
     },
