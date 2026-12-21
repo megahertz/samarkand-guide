@@ -71,7 +71,8 @@ Cамаркандская сеть поменьше. Самый интересн
   плохо, заказывать лучше через [Telegram-бот](https://t.me/orzon_uz_bot) или по
   телефону +998 (95) 410-08-88.
 
-- [Korzinka Go](https://korzinka.uz/go)
+- [Korzinka Go](https://korzinka.uz/go) — с марта 2025 года доставляет по всему
+  Самарканду. Если товара нет, звонят и предлагают замену.
 
 - [Mango Market](https://www.instagram.com/_mango_market_)
   ([Android](https://play.google.com/store/apps/details?id=com.mangomarket&hl=ru),
