@@ -29,12 +29,11 @@ jobs:
       - run: npm ci
       - run: npm run build
 
-      - uses: cloudflare/pages-action@v1
+      - uses: cloudflare/wrangler-action@v4
         with:
           accountId: ${{ secrets.cloudflare_account_id }}
           apiToken: ${{ secrets.cloudflare_api_token }}
-          branch:
-            ${{ contains(github.event.head_commit.message, '#dev') && 'dev' ||
+          command:
+            pages deploy build --project-name=samarkand-guide --branch=${{
+            contains(github.event.head_commit.message, '#dev') && 'dev' ||
             'master' }}
-          directory: build
-          projectName: samarkand-guide
