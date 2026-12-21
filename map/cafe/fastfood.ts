@@ -15,8 +15,13 @@ export default {
     {
       label: 'У Шевкета — крымско-татарские чебуреки',
       address: 'ул. Огахий, 31A (напротив городской больницы)',
-      location: [39.665721, 66.948169],
-      yandexMap: 'https://yandex.com/maps/org/159769236043',
+      location: [39.665636, 66.948356],
+      yandexMap: 'https://yandex.uz/maps/org/159769236043/',
+      twoGis: 'https://2gis.uz/samarkand/firm/70000001077486554',
+      googleMap: 'https://maps.google.com/?cid=2782839865144351194',
+      telegram: 'https://t.me/chebureki_u_shevketa1',
+      instagram: 'https://www.instagram.com/chebureki_u_shevketa/',
+      openHours: [{ time: '07:00 - 19:00' }],
     },
   ],
 } satisfies MapCategory;
