@@ -55,13 +55,18 @@ export default {
           address: 'Согдиана, Али Кушчи 62',
           yandexMap:
             'https://yandex.uz/maps/org/meros_international/9656393325/',
-          telegram: 'https://t.me/meros_hospital',
+          twoGis: 'https://2gis.uz/samarkand/firm/70000001092879133',
+          googleMap: 'https://maps.google.com/?cid=10269320600206242362',
+          telegram: 'https://t.me/meroshospital',
+          telegram2: 'https://t.me/meros_hospital',
           instagram: 'https://www.instagram.com/meroshospital/',
+          facebook: 'https://www.facebook.com/61561168865355',
           openHours: [{ time: 'круглосуточно' }],
           phones: ['+998 (55) 705-08-08'],
           description:
             'Большая многопрофильная клиника, есть лаборатория и УЗИ. В чате ' +
-            'хвалят терапевта, лора, эндокринолога и хирургов.',
+            'хвалят терапевта, лора, эндокринолога и хирургов. Детей с ' +
+            'травмами принимает хирург Муталибов Анвар Икромович.',
         },
       ],
     },
