@@ -56,6 +56,8 @@ export default {
       label: 'Festival Mall',
       location: [39.670405, 66.936369],
       address: 'Фархадская 57а',
+      googleMap: 'https://maps.google.com/?cid=11150125775087683071',
+      yandexMap: 'https://yandex.uz/maps/org/festival_mall/205628716541/',
       twoGis: 'https://2gis.uz/samarkand/firm/70000001096915190',
       telegram: 'https://t.me/festivalmall',
       instagram: 'https://www.instagram.com/festival.mall/',
