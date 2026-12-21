@@ -102,6 +102,14 @@ export default {
         'фудкорта.',
     },
     {
+      label: 'Игровая площадка в Festival Mall',
+      location: [39.670296, 66.936824],
+      yandexMap: 'https://yandex.uz/maps/org/festival_mall/205628716541/',
+      description:
+        'Новая площадка на последнем этаже, рядом фудкорт. На декабрь 2025 ' +
+        'вход стоил 80,000UZS без ограничения по времени.',
+    },
+    {
       label: 'Игровая площадка Play arena в Family Park',
       location: [39.663462, 66.907895],
       yandexMap: 'https://yandex.uz/maps/org/104778732221/',
