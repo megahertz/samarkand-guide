@@ -52,5 +52,22 @@ export default {
       twoGis: 'https://2gis.uz/samarkand/firm/70000001079116021',
       phones: ['+998 (95) 611‒66‒66'],
     },
+    {
+      label: 'Festival Mall',
+      location: [39.670405, 66.936369],
+      address: 'Фархадская 57а',
+      googleMap: 'https://maps.google.com/?cid=11150125775087683071',
+      yandexMap: 'https://yandex.uz/maps/org/festival_mall/205628716541/',
+      twoGis: 'https://2gis.uz/samarkand/firm/70000001096915190',
+      telegram: 'https://t.me/festivalmall',
+      instagram: 'https://www.instagram.com/festival.mall/',
+      phones: [
+        '+998 (90) 606-04-94',
+        '+998 (99) 053-88-83',
+        '+998 (90) 604-00-04',
+      ],
+      openHours: [{ time: '10:00 - 23:00' }],
+      description: 'Открылся в октябре 2025.',
+    },
   ],
 } satisfies MapCategory;
