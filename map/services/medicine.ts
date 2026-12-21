@@ -49,6 +49,20 @@ export default {
           ],
           description: 'Неплохой медицинский центр. Подешевле, но и попроще.',
         },
+        {
+          label: 'Meros International',
+          location: [39.654133, 66.910493],
+          address: 'Согдиана, Али Кушчи 62',
+          yandexMap:
+            'https://yandex.uz/maps/org/meros_international/9656393325/',
+          telegram: 'https://t.me/meros_hospital',
+          instagram: 'https://www.instagram.com/meroshospital/',
+          openHours: [{ time: 'круглосуточно' }],
+          phones: ['+998 (55) 705-08-08'],
+          description:
+            'Большая многопрофильная клиника, есть лаборатория и УЗИ. В чате ' +
+            'хвалят терапевта, лора, эндокринолога и хирургов.',
+        },
       ],
     },
     {
