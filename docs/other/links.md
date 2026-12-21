@@ -19,7 +19,9 @@ description:
 
 - [icon-telegram Чат Релокейшен Самарканд](https://t.me/+7MDLGBy89ZVkNDZi) -
   основной чат
-- [icon-telegram Чат для родителей](https://t.me/relocationSamarkandKids)
+- [icon-telegram Чат для родителей](https://t.me/+jogSv6MW9N01MTdi) - перед
+  вступлением напишите админу [@jjnin](https://t.me/jjnin) и укажите, кто
+  поделился ссылкой
 - [icon-telegram Чат для женщин](https://t.me/+luB2ssBS-C9iYmRi)
 - [icon-telegram Чат про IT](https://t.me/+88R9O_KEDekzZTFi)
 - [icon-telegram Чат про домашних животны](https://t.me/petssamarkand)
