@@ -158,6 +158,7 @@ image: ./img/airport.jpg
 [уменьшили максимальный штраф](https://www.norma.uz/novoe_v_zakonodatelstve/sankcii_za_narusheniya_pravil_prebyvaniya_peresmotreli)
 {' '}до 20БРВ.{' '}
 [Официальное положение о регистрации](https://lex.uz/ru/docs/8644096).
+[Старое положение](https://lex.uz/ru/docs/4015759) (утратило силу 06.05.2026).
 
 :::caution Срок регистрации
 
