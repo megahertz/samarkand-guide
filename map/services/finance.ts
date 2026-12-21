@@ -10,6 +10,7 @@ export default {
       location: [39.639216, 66.939005],
       yandexMap: 'https://yandex.uz/maps/org/16690864113',
       twoGis: 'https://2gis.uz/samarkand/firm/70000001092973835',
+      googleMap: 'https://maps.google.com/?cid=9526489710729884018',
       web: 'https://kapitalbank.uz/ru/',
       facebook: 'https://facebook.com/kapitalbank.uz',
       instagram: 'https://www.instagram.com/kapitalbank.uz/',
