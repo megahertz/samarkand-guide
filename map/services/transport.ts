@@ -26,6 +26,18 @@ export default {
       youtube: 'https://www.youtube.com/channel/UCeY51gW0ALT_9xR_fyB7xlg',
     },
     {
+      label: 'Автовокзал',
+      location: [39.676556, 67.043008],
+      icon: 'islands#blueMassTransitIcon',
+      yandexMap: 'https://yandex.uz/maps/org/244768830153/',
+      twoGis: 'https://2gis.uz/samarkand/firm/70000001103175185',
+      googleMap: 'https://maps.google.com/?cid=48855345301518905',
+      web: 'https://avtoticket.uz/',
+      description:
+        'Новый автовокзал, открыт в 2025 году. Автобусы до Ташкента и ' +
+        'других городов. Билеты на avtoticket.uz.',
+    },
+    {
       label: 'Ташкентский пятак возле обсерватории Улугбека',
       id: 'tashkent-pyatok',
       location: [39.675929, 67.006052],
