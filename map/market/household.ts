@@ -48,35 +48,6 @@ export default {
       ],
     },
     {
-      label: 'Home market',
-      location: [39.655114, 66.95694],
-      yandexMap: 'https://yandex.uz/maps/org/home_market/82877578829/',
-      twoGis: 'https://2gis.uz/samarkand/firm/70000001078513814',
-      googleMap: 'https://goo.gl/maps/MoDkh443peRx2cfS9',
-      web: 'https://hm.uz/',
-      telegram: 'https://t.me/hm_uz',
-      instagram: 'https://www.instagram.com/homemarketuz/',
-      facebook: 'https://www.facebook.com/homemarketuz/',
-      phones: ['+998 (90) 285-55-55'],
-      description:
-        'Очень пытается быть похожим на IKEA, и это даже иногда получается. ' +
-        'Большое разнообразие, от мебели до хозтоваров и одежды. Дороговато, ' +
-        'но заглянуть точно стоит.',
-    },
-    {
-      label: 'Red tag',
-      location: [39.658292, 66.944207],
-      yandexMap: 'https://yandex.uz/maps/org/red_tag/32444389977/',
-      twoGis: 'https://2gis.uz/samarkand/firm/70000001078502416',
-      googleMap: 'https://maps.app.goo.gl/HEcxKi9FfT5foBTX8',
-      instagram: 'https://www.instagram.com/redtaguzbekistan/',
-      phones: ['+998 (78) 140-14-14'],
-      description:
-        'Это больше магазин одежды, но так-же там есть неплохие ' +
-        'товары для дома вроде посуды, декора и постельного белья хорошего ' +
-        'качества.',
-    },
-    {
       id: 'sag-lelit',
       label: 'SAG Express & LELIT',
       location: [39.680088, 66.908295],
